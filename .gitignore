@@ -1,0 +1,15 @@
+# Cipi links these from shared/ into every release
+/wp-config.php
+/wp-content/uploads/
+.env
+
+# Written at runtime or at deploy time
+/wp-content/upgrade/
+/wp-content/cache/
+/wp-content/debug.log
+/wp-content/themes/cipi-blog/assets/build-info.json
+/REVISION
+
+# Local tooling
+/node_modules/
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "name": "cipi-wordpress-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional asset build for Cipi's --node-build: writes the theme's assets/build-info.json, shown on the Deploy status page.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

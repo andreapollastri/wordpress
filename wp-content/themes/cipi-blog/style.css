@@ -1,0 +1,22 @@
+/*
+Theme Name: Cipi Blog
+Theme URI: https://cipi.sh
+Author: Cipi demo
+Description: A child theme of Twenty Twenty-Five for the Cipi WordPress demo: committed in Git, deployed in releases. Its assets/build-info.json is written by the optional asset build (npm run build).
+Template: twentytwentyfive
+Requires at least: 6.7
+Requires PHP: 8.1
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: cipi-blog
+*/
+
+.wp-block-post-featured-image img {
+	border-radius: 6px;
+}
+
+.wp-block-code,
+code {
+	font-size: 0.9em;
+}
